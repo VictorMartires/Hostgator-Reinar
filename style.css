@@ -1,0 +1,80 @@
+/*
+Theme Name: Reinar Marketing
+Theme URI: https://reinarmarketing.com.br/
+Author: Reinar Marketing
+Description: Tema próprio, leve e server-rendered para a presença institucional da Reinar Marketing. Scaffold inicial para staging e migração controlada do site estático.
+Version: 0.1.0
+Requires at least: 6.4
+Requires PHP: 8.1
+Text Domain: reinar-marketing
+*/
+
+:root {
+  --reinar-navy: #152039;
+  --reinar-blue: #0443cf;
+  --reinar-coral: #ff6341;
+  --reinar-surface: #f5f7fb;
+  --reinar-text: #152039;
+  --reinar-muted: #536078;
+  --reinar-border: #dfe7f2;
+  --reinar-radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--reinar-surface);
+  color: var(--reinar-text);
+  font-family: Poppins, Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--reinar-blue);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--reinar-coral);
+  outline-offset: 3px;
+}
+
+.site-shell {
+  min-height: 100vh;
+}
+
+.site-main,
+.site-header__inner,
+.site-footer__inner {
+  width: min(1180px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.site-header,
+.site-footer {
+  background: var(--reinar-navy);
+  color: #fff;
+}
+
+.site-header__inner,
+.site-footer__inner {
+  padding-block: 20px;
+}
+
+.site-main {
+  padding-block: 56px;
+}
+
+.site-footer {
+  margin-top: 48px;
+}

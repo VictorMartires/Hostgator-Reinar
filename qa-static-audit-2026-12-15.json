@@ -1,0 +1,60 @@
+{
+  "pages": {
+    "html_pages": 103,
+    "title": 103,
+    "description": 103,
+    "canonical": 103,
+    "robots": 103,
+    "hreflang": 100,
+    "jsonld": 103,
+    "pages_with_one_h1": 103,
+    "h1_total": 103,
+    "lang_pt-br": 43,
+    "mailto_references": 103,
+    "whatsapp_references": 103,
+    "form": 5,
+    "mailto_forms": 5,
+    "lang_de": 20,
+    "organization_schema": 5,
+    "faq_schema": 1,
+    "lang_en": 20,
+    "lang_es": 20
+  },
+  "schema_types": {
+    "WebPage": 91,
+    "CollectionPage": 5,
+    "AdvertisingAgency": 1
+  },
+  "forms": [
+    "contato.html",
+    "de/kontakt.html",
+    "en/contact.html",
+    "es/contacto.html",
+    "pt-br/contato.html"
+  ],
+  "internal_missing_links": [],
+  "files_without_hreflang": [
+    "legal-notice.html",
+    "privacy-policy.html",
+    "termos-legais.html"
+  ],
+  "sitemaps": {
+    "sitemap.xml": {
+      "urls": 103,
+      "has_sitemap_namespace": true
+    },
+    "public/sitemap.xml": {
+      "urls": 103,
+      "has_sitemap_namespace": true
+    }
+  },
+  "route_manifests": {
+    "manus-routes.json": 103,
+    "public/manus-routes.json": 103
+  },
+  "robots": {
+    "exists": true,
+    "has_sitemap": true,
+    "allows_root": true
+  }
+}

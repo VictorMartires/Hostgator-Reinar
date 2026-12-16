@@ -1,0 +1,69 @@
+<!--
+  Modelo semântico para uma página de solução.
+  Use FAQPage somente para perguntas e respostas visíveis nesta página.
+  O bloco Review é opcional e não deve ser usado para fabricar estrelas.
+  Para Reinar, testimonials próprios não devem receber AggregateRating de LocalBusiness/Organization.
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      "@id": "{{ CANONICAL_URL }}#faq",
+      "url": "{{ CANONICAL_URL }}",
+      "inLanguage": "{{ LANGUAGE }}",
+      "about": {"@id": "{{ CANONICAL_URL }}#service"},
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "{{ QUESTION_1 }}",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "{{ ANSWER_1 }}"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "{{ CANONICAL_URL }}#service",
+      "name": "{{ SERVICE_NAME }}",
+      "url": "{{ CANONICAL_URL }}",
+      "provider": {"@id": "https://reinarmarketing.com.br/#organization"}
+    }
+  ]
+}
+</script>
+
+<!--
+  Somente se a solução tiver reviews reais, específicos, visíveis e atribuídos:
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "@id": "{{ REVIEW_URL }}#review-1",
+  "itemReviewed": {
+    "@type": "Service",
+    "@id": "{{ CANONICAL_URL }}#service",
+    "name": "{{ SERVICE_NAME }}"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "{{ REVIEWER_NAME }}"
+  },
+  "reviewBody": "{{ REVIEW_TEXT }}",
+  "reviewRating": {
+    "@type": "Rating",
+    "ratingValue": 5,
+    "bestRating": 5,
+    "worstRating": 1
+  },
+  "datePublished": "{{ REVIEW_DATE }}"
+}
+</script>
+
+  Esse bloco descreve semanticamente a avaliação. Não usar AggregateRating no
+  Organization/LocalBusiness da Reinar para tentar obter estrelas.
+-->

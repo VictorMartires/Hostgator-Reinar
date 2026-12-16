@@ -1,0 +1,89 @@
+<!-- Modelo: substituir os valores entre {{ }} antes de publicar. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Organization", "LocalBusiness"],
+      "@id": "https://reinarmarketing.com.br/#organization",
+      "name": "Reinar Marketing",
+      "url": "https://reinarmarketing.com.br/",
+      "logo": "https://reinarmarketing.com.br/assets/logo-reinar-marketing.webp",
+      "image": "https://reinarmarketing.com.br/assets/hero-production.jpg",
+      "description": "Agência de marketing que conecta estratégia, SEO, GEO, criação e tecnologia para empresas serem encontradas, entendidas e escolhidas.",
+      "email": "contato@reinarmarketing.com.br",
+      "telephone": "+55 47 99722-6971",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Vinte Oito de Agosto, 887, Sala 1",
+        "addressLocality": "Guaramirim",
+        "addressRegion": "SC",
+        "postalCode": "89270-000",
+        "addressCountry": "BR"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Brasil"
+      },
+      "sameAs": [
+        "https://www.facebook.com/people/Reinar-Marketing/100083967930378",
+        "https://br.linkedin.com/company/reinarmarketing",
+        "https://www.youtube.com/watch?v=xpxrqKEG_c0",
+        "https://www.tiktok.com/@reinarmarketing"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "contato@reinarmarketing.com.br",
+        "telephone": "+55 47 99722-6971",
+        "availableLanguage": ["pt-BR", "en", "es", "de"]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://reinarmarketing.com.br/#website",
+      "url": "https://reinarmarketing.com.br/",
+      "name": "Reinar Marketing",
+      "publisher": {
+        "@id": "https://reinarmarketing.com.br/#organization"
+      },
+      "inLanguage": "{{ LANGUAGE }}"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "{{ CANONICAL_URL }}#webpage",
+      "url": "{{ CANONICAL_URL }}",
+      "name": "{{ PAGE_TITLE }}",
+      "description": "{{ META_DESCRIPTION }}",
+      "isPartOf": {
+        "@id": "https://reinarmarketing.com.br/#website"
+      },
+      "about": {
+        "@id": "https://reinarmarketing.com.br/#organization"
+      },
+      "breadcrumb": {
+        "@id": "{{ CANONICAL_URL }}#breadcrumb"
+      },
+      "inLanguage": "{{ LANGUAGE }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ CANONICAL_URL }}#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://reinarmarketing.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "{{ BREADCRUMB_NAME }}",
+          "item": "{{ CANONICAL_URL }}"
+        }
+      ]
+    }
+  ]
+}
+</script>

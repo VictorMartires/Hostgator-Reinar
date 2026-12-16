@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /build_pages.py
+Sitemap: https://reinarmarketing.com.br/sitemap.xml

@@ -1,0 +1,53 @@
+<!-- Retrato de Haidi Reinar: WebP responsivo com fallback PNG. -->
+<figure class="team-portrait">
+  <picture>
+    <source
+      type="image/webp"
+      srcset="
+        /assets/team/haidi-reinar-480.webp 480w,
+        /assets/team/haidi-reinar-720.webp 720w,
+        /assets/team/haidi-reinar-900.webp 900w
+      "
+      sizes="(max-width: 680px) calc(100vw - 32px), 420px"
+    >
+    <img
+      src="/assets/team/haidi-reinar.png"
+      alt="Retrato de Haidi Reinar, CEO e Diretora Executiva da Reinar Marketing"
+      width="900"
+      height="777"
+      loading="lazy"
+      decoding="async"
+    >
+  </picture>
+  <figcaption>
+    Haidi Reinar — CEO e Diretora Executiva da Reinar Marketing.
+  </figcaption>
+</figure>
+
+<!-- Retrato de Neemias Steinle: WebP responsivo com fallback PNG. -->
+<figure class="team-portrait">
+  <picture>
+    <source
+      type="image/webp"
+      srcset="
+        /assets/team/neemias-steinle-480.webp 480w,
+        /assets/team/neemias-steinle-720.webp 720w,
+        /assets/team/neemias-steinle-900.webp 900w
+      "
+      sizes="(max-width: 680px) calc(100vw - 32px), 420px"
+    >
+    <img
+      src="/assets/team/neemias-steinle.png"
+      alt="Retrato de Neemias Steinle, COO e Diretor de Operações da Reinar Marketing"
+      width="790"
+      height="790"
+      loading="lazy"
+      decoding="async"
+    >
+  </picture>
+  <figcaption>
+    Neemias Steinle — COO e Diretor de Operações da Reinar Marketing.
+  </figcaption>
+</figure>
+
+<!-- A imagem principal do hero pode usar fetchpriority="high"; os retratos acima ficam lazy. -->

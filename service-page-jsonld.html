@@ -1,0 +1,81 @@
+<!-- Modelo: substituir os valores entre {{ }} antes de publicar. -->
+<!-- O texto de name, description, audience e serviceOutput deve existir visivelmente na página. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "{{ CANONICAL_URL }}#service",
+      "name": "{{ SERVICE_NAME }}",
+      "url": "{{ CANONICAL_URL }}",
+      "description": "{{ SERVICE_DESCRIPTION }}",
+      "serviceType": "{{ SERVICE_TYPE }}",
+      "provider": {
+        "@id": "https://reinarmarketing.com.br/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Brasil"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "{{ AUDIENCE_TYPE }}"
+      },
+      "serviceOutput": {
+        "@type": "Thing",
+        "name": "{{ SERVICE_OUTPUT }}"
+      },
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "{{ CANONICAL_URL }}",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+55 47 99722-6971",
+          "contactType": "sales"
+        }
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "{{ CANONICAL_URL }}#webpage",
+      "url": "{{ CANONICAL_URL }}",
+      "name": "{{ PAGE_TITLE }}",
+      "isPartOf": {
+        "@id": "https://reinarmarketing.com.br/#website"
+      },
+      "about": {
+        "@id": "{{ CANONICAL_URL }}#service"
+      },
+      "breadcrumb": {
+        "@id": "{{ CANONICAL_URL }}#breadcrumb"
+      },
+      "inLanguage": "{{ LANGUAGE }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "{{ CANONICAL_URL }}#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://reinarmarketing.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Serviços",
+          "item": "https://reinarmarketing.com.br/servicos.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "{{ SERVICE_NAME }}",
+          "item": "{{ CANONICAL_URL }}"
+        }
+      ]
+    }
+  ]
+}
+</script>
