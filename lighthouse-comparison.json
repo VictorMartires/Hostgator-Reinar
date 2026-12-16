@@ -1,0 +1,139 @@
+{
+  "before_url": "http://127.0.0.1:3001/portfolio.html",
+  "after_url": "http://127.0.0.1:3000/portfolio.html",
+  "runs": 1,
+  "metrics": {
+    "mobile": {
+      "before": {
+        "performance": {
+          "mean": 84.0,
+          "median": 84.0,
+          "runs": 1
+        },
+        "cls": {
+          "mean": 0.06897531110680721,
+          "median": 0.06897531110680721,
+          "runs": 1
+        },
+        "lcp_ms": {
+          "mean": 4352.1786,
+          "median": 4352.1786,
+          "runs": 1
+        },
+        "fcp_ms": {
+          "mean": 1519.6187,
+          "median": 1519.6187,
+          "runs": 1
+        },
+        "tbt_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "runs": 1
+        },
+        "transfer_bytes": {
+          "mean": 1315792.0,
+          "median": 1315792.0,
+          "runs": 1
+        }
+      },
+      "after": {
+        "performance": {
+          "mean": 84.0,
+          "median": 84.0,
+          "runs": 1
+        },
+        "cls": {
+          "mean": 0.06897531110680721,
+          "median": 0.06897531110680721,
+          "runs": 1
+        },
+        "lcp_ms": {
+          "mean": 4352.018600000001,
+          "median": 4352.018600000001,
+          "runs": 1
+        },
+        "fcp_ms": {
+          "mean": 1519.0947,
+          "median": 1519.0947,
+          "runs": 1
+        },
+        "tbt_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "runs": 1
+        },
+        "transfer_bytes": {
+          "mean": 1315763.0,
+          "median": 1315763.0,
+          "runs": 1
+        }
+      }
+    },
+    "desktop": {
+      "before": {
+        "performance": {
+          "mean": 99.0,
+          "median": 99.0,
+          "runs": 1
+        },
+        "cls": {
+          "mean": 0.06489061440949231,
+          "median": 0.06489061440949231,
+          "runs": 1
+        },
+        "lcp_ms": {
+          "mean": 804.0649999999999,
+          "median": 804.0649999999999,
+          "runs": 1
+        },
+        "fcp_ms": {
+          "mean": 421.68649999999997,
+          "median": 421.68649999999997,
+          "runs": 1
+        },
+        "tbt_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "runs": 1
+        },
+        "transfer_bytes": {
+          "mean": 1328610.0,
+          "median": 1328610.0,
+          "runs": 1
+        }
+      },
+      "after": {
+        "performance": {
+          "mean": 99.0,
+          "median": 99.0,
+          "runs": 1
+        },
+        "cls": {
+          "mean": 0.06489061440949231,
+          "median": 0.06489061440949231,
+          "runs": 1
+        },
+        "lcp_ms": {
+          "mean": 803.6090000000002,
+          "median": 803.6090000000002,
+          "runs": 1
+        },
+        "fcp_ms": {
+          "mean": 425.1684,
+          "median": 425.1684,
+          "runs": 1
+        },
+        "tbt_ms": {
+          "mean": 0.0,
+          "median": 0.0,
+          "runs": 1
+        },
+        "transfer_bytes": {
+          "mean": 1328709.0,
+          "median": 1328709.0,
+          "runs": 1
+        }
+      }
+    }
+  }
+}
